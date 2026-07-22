@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Live Display</title>
+
+  <link rel="stylesheet"
+   href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+
+<style>
+  body{height:100vh;}
+</style>
+
+<body>
+
+    <div class="nav">
+
+  <h2>🏥Hospital Smart Token System</h2>
+
+  <a href="/">Patient</a>
+  <a href="/doctor">Doctor</a>
+  <a href="/display">Display</a>
+
+</div>
+
+
+<div class="card">
+  <h1 id="current">Now Serving: ---</h1>
+  <h3 id="waiting">Waiting: ---</h3>
+
+  <select id="department">
+    <option value="">Select Department</option>
+  </select>
+</div>
+
+
+<script src="{{ url_for('static', filename='javascript/display.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Doctor Dashboard</title>
+
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+
+<style>
+  body{height:100vh;}
+</style>
+
+<body>
+
+<!-- Navbar -->
+<div class="nav">
+  <h2>🏥Hospital Smart Token System</h2>
+  <a href="/patient">Patient</a>
+  <a href="/doctor">Doctor</a>
+  <a href="/display">Display</a>
+</div>
+
+<div class="card">
+  <h2>Doctor Dashboard</h2>
+
+  <select id="department">
+    <option value="">Select Department</option>
+  </select>
+
+  <h3>Next Patient</h3>
+  <p id="nextPatient">---</p>
+  <p id="nextPatient2">---</p>
+  
+
+  <button onclick="completePatient()">Mark Complete</button>
+
+  <h3>Queue</h3>
+  <ul id="queueList"></ul>
+
+  <h3>Department Statistics</h3>
+  <p id="statsBox"></p>
+</div>
+
+
+<script src="{{ url_for('static', filename='javascript/doctor.js') }}"></script>
+
+</body>
+</html>

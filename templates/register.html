@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Get Token</title>
+
+  <link rel="stylesheet"
+   href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+
+<style>
+  body{height:100vh;}
+</style>
+
+<body>
+
+    <div class="nav">
+
+  <h2>🏥Hospital Smart Token System</h2>
+
+  <a href="/">Patient</a>
+  <a href="/doctor">Doctor</a>
+  <a href="/display">Display</a>
+
+</div>
+
+
+<div class="card">
+  <h2>Patient Registration</h2>
+
+  <input id="name" class="info" placeholder="Name">
+  <input id="age" class="info" type="number" placeholder="Age">
+  <input id="phone" class="info" type="tel" placeholder="Phone">
+  
+  <select id="department">
+    <option value="">Select Department</option>
+  </select>
+
+  <label id=" emergency" style="display:flex; align-items:center; margin-top:10px;">
+    <input type="checkbox" id="emergencyCheck">
+    Emergency Case
+  </label>
+
+  <button onclick="register()">Get Token</button>
+
+  <h3 id="result"></h3>
+</div>
+
+
+<script src="{{ url_for('static', filename='javascript/register.js') }}"></script>
+
+</body>
+</html>

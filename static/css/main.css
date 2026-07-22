@@ -1,0 +1,150 @@
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    background: #f5f7fa;
+    color: #1f2937;
+    background-image: linear-gradient(135deg , #7F7FD5     , #91EAE4);
+    height:100%;
+}
+
+
+.nav {
+    background: #2563eb;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.nav h2 {
+    color: white;
+    margin: 0;
+    font-size: 24px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+
+.card {
+    background: white;
+    padding: 30px;
+    max-width: 500px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+
+input, select {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #047857; 
+}
+
+#queueList{
+    padding:0;
+}
+
+
+#queueList li {
+    background: #e0f2fe;
+    padding: 10px 15px;
+    margin: 5px 0;
+    border-radius: 8px;
+    list-style: none;
+}
+
+#nextPatient {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2563eb;
+    margin: 10px 0;
+}
+
+#statsBox {
+    background: #fef3c7;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Display Screen */
+#current {
+    font-size: 48px;
+    color: #2563eb;
+    margin-top: 30px;
+}
+
+#waiting {
+    font-size: 28px;
+    color: #6b7280;
+    margin-top: 10px;
+}
+
+/* Emergency Highlight */
+.emergency {
+    background: #f87171 !important;
+    color: white !important;
+}
+
+.info{
+    width:94%;
+}
+
+#emergencyCheck{
+    width:10%;
+    height:15px;
+}
